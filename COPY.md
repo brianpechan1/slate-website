@@ -1,5 +1,7 @@
 # Homepage copy deck
 
+> **Status, December 17, 2026:** the live words now come from `index.html` (Pipeline console direction, with lighter sections). Changes from Brian's review: new "Our approach" section (other firms use cold email, cold calls, mailers and conferences; we use targeted paid ads), screening covers all hard criteria, six "Built around your firm" cards, rewritten "Why the data matters", buttons read "Book a call" / "Text us". **The Results section is on hold** until Brian confirms the pilot numbers below; it is not on the site.
+
 This is the one source of words for every design direction. Directions may cut, reorder or re-break lines to fit their layout, but must not add claims, numbers or adjectives. Items marked **CONFIRM** are waiting on Brian.
 
 **Voice:** a confident peer talking to advisors. Plain and specific, with short sentences. Firm voice is "we"; the founder section is in third person.
