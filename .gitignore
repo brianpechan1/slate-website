@@ -6,3 +6,4 @@ secrets*
 node_modules/
 /_scratch/
 .claude/
+_qa/
