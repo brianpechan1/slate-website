@@ -1,0 +1,9 @@
+# GitHub Pages build settings. The site is plain HTML; this file only keeps
+# the internal notes below from being served on slategrowthpartners.com.
+exclude:
+  - COPY.md
+  - DESIGN-NOTES.md
+  - DNS-BACKUP.md
+  - INVENTORY.md
+  - README.md
+  - _qa
