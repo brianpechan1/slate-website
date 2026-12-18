@@ -1,0 +1,6 @@
+# slategrowthpartners.com
+User-agent: *
+Allow: /
+Disallow: /directions/
+
+Sitemap: https://slategrowthpartners.com/sitemap.xml
